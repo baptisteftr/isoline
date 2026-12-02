@@ -1,0 +1,16 @@
+{
+  "name": "isoline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Isometric line-art illustrations (products, data, energy scenes) rendered to animated SVG.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "demo": "node scripts/render.mjs examples/energy.mjs examples/device.mjs examples/chart.mjs --name cards --footer \"ENERGY · IOT · DATA|ISOMETRIC|ISOLINE\" && node scripts/explode.mjs examples/sensor.mjs",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "optionalDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

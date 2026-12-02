@@ -1,0 +1,10 @@
+{
+  "name": "isoline",
+  "version": "0.1.0",
+  "description": "Isometric line-art illustrations from code: dashboard cards, IoT products, 3D charts, energy scenes and interactive exploded views, as animated SVG/PNG.",
+  "author": { "name": "Baptiste Fortier", "url": "https://github.com/baptisteftr" },
+  "homepage": "https://github.com/baptisteftr/isoline",
+  "repository": "https://github.com/baptisteftr/isoline",
+  "license": "MIT",
+  "keywords": ["isometric", "illustration", "svg", "line-art", "dataviz", "iot", "exploded-view"]
+}

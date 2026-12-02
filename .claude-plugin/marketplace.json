@@ -1,0 +1,19 @@
+{
+  "name": "isoline",
+  "owner": {
+    "name": "Baptiste Fortier",
+    "url": "https://github.com/baptisteftr"
+  },
+  "metadata": {
+    "description": "isoline: isometric line-art illustrations for Claude Code (cards, IoT products, 3D charts, exploded views).",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "isoline",
+      "source": "./",
+      "description": "Isometric line-art illustrations from code: dashboard cards, IoT products, 3D charts, energy scenes and interactive exploded views, as animated SVG/PNG.",
+      "version": "0.1.0"
+    }
+  ]
+}
