@@ -4,11 +4,13 @@
 
 It ships as a **Claude Code skill** (ask *"draw an isometric card of our gateway"* and Claude builds and checks the scene) and works as a **zero-dependency JS library** too.
 
-[Français](README.fr.md)
+**[Live demos](https://baptisteftr.github.io/isoline/)** · [Français](README.fr.md)
 
 <p align="center"><img src="docs/cards.svg" alt="Three dashboard cards: a house with solar panels, battery and electric car; an IoT gateway with sensors; a 3D bar chart" width="100%"></p>
 
 <p align="center"><img src="docs/sensor-loop.svg" alt="Exploded view of a soil sensor: probe, enclosure, battery, radio board, lid and antenna separating and coming back together" width="420"></p>
+
+<p align="center"><a href="https://baptisteftr.github.io/isoline/sensor.html">Try the interactive exploded view →</a></p>
 
 ## What you get
 

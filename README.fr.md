@@ -4,7 +4,7 @@
 
 C'est un **skill Claude Code** (demande *« dessine une carte isométrique de notre passerelle »* et Claude construit puis vérifie la scène), et c'est aussi une **bibliothèque JS sans dépendance**.
 
-[English](README.md)
+**[Démos en ligne](https://baptisteftr.github.io/isoline/)** · [English](README.md)
 
 <p align="center"><img src="docs/cards.svg" alt="Trois cartes : maison avec panneaux solaires, batterie et voiture électrique ; passerelle IoT avec capteurs ; histogramme 3D" width="100%"></p>
 

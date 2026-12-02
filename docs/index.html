@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>isoline demos</title>
+<meta name="description" content="Live demos of isoline: isometric line-art illustrations from code.">
+<style>
+:root{--bg:#1c1c1c;--card:#131313;--text:#ededed;--muted:#8a8a8a;--rule:#2a2a2a;--accent:#56d9bb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;line-height:1.5}
+main{max-width:1180px;margin:0 auto;padding:56px 16px 72px}
+h1{font-size:44px;font-weight:400;letter-spacing:-1.2px;margin:0}
+.lede{color:var(--muted);max-width:60ch;margin:10px 0 0;font-size:15px}
+.links{display:flex;gap:20px;margin-top:18px;font-size:14px}
+a{color:var(--text);text-underline-offset:3px;text-decoration-color:#555}
+a:hover{text-decoration-color:var(--accent)}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:20px;margin-top:40px}
+.demo{display:block;background:var(--card);text-decoration:none;padding:16px 16px 20px}
+.demo img{display:block;width:100%;height:auto}
+.demo b{display:block;font-weight:600;font-size:14px;margin-top:14px}
+.demo span{color:var(--muted);font-size:13px}
+.demo:hover b{color:var(--accent)}
+.demo:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{margin-top:40px;font-size:11px;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase}
+@media (max-width:760px){.grid{grid-template-columns:1fr}h1{font-size:36px}}
+</style>
+<main>
+  <h1>isoline</h1>
+  <p class="lede">Isometric line-art illustrations from code. Thin strokes, one accent, animated SVG. Works as a Claude Code plugin and as a zero-dependency JS library.</p>
+  <div class="links"><a href="https://github.com/baptisteftr/isoline">GitHub</a><a href="https://github.com/baptisteftr/isoline#use-it-with-claude-code">Install the plugin</a></div>
+  <div class="grid">
+    <a class="demo" href="cards.html"><img src="cards.svg" alt="Three animated dashboard cards: energy, IoT gateway, 3D bar chart" width="1276" height="694"><b>Dashboard cards</b><span>Energy flows, radio waves, bars growing on load</span></a>
+    <a class="demo" href="sensor.html"><img src="sensor-loop.svg" alt="Soil sensor separating into its parts and coming back together" width="472" height="560"><b>Exploded view</b><span>Interactive: states, gap slider, hover</span></a>
+  </div>
+  <footer>MIT · style inspired by illos.dev</footer>
+</main>
+</html>
