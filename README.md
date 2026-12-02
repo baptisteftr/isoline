@@ -84,10 +84,6 @@ Scene files can live anywhere: the scripts resolve `import … from 'isoline'` f
 - Exploded views move along one axis. Parts flying off in several directions can be drawn in the wrong order.
 - Text uses system fonts (Helvetica Neue / Menlo with fallbacks). For pixel-identical renders everywhere, embed your own font.
 
-## Credits
-
-The visual style is inspired by the isometric dashboard cards shared by [illos.dev](https://illos.dev). This project is an independent implementation: all code and scenes are original.
-
 ## License
 
 [MIT](LICENSE)

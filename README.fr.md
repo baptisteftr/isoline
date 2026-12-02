@@ -43,6 +43,6 @@ npm run demo                               # rend les exemples dans ./out
 
 Les commandes, l'API et le fonctionnement sont décrits dans le [README anglais](README.md) et dans [`references/api.md`](skills/isoline/references/api.md).
 
-## Crédits et licence
+## Licence
 
-Le style visuel s'inspire des cartes isométriques partagées par [illos.dev](https://illos.dev). Ce projet en est une implémentation indépendante : tout le code et toutes les scènes sont originaux. Licence [MIT](LICENSE).
+[MIT](LICENSE)
