@@ -11,8 +11,9 @@ Paths below are relative to this skill's directory (`<skill>`). Scene files can 
 
 ## Workflow
 
+0. **Plate or no plate?** A card or bare scene can sit on a `plate()` (rounded slab, screws, faint grid) or stand alone on empty ground. If the user has not said so (« sans socle », "no base", "on a plate", "standalone"…), ask before writing the scene — one short question with two choices: **with a plate** (the usual isoline look) or **without** (objects only). Use your question tool if you have one; otherwise ask in one sentence and wait for the answer. Ask once per request, not once per card: the choice applies to every scene of the deliverable. Exploded views never have a plate: do not ask for them.
 1. **Pick the output.** Dashboard card(s) → card scene. Device you want to take apart → exploded scene. Illustration alone → card scene rendered with `--bare`.
-2. **Sketch in units before coding.** 1 unit ≈ one grid cell. Lay everything on a `plate()`. Decide which ONE element carries the message: it alone gets `material: 'accent'` / `stroke: 'accent'`.
+2. **Sketch in units before coding.** 1 unit ≈ one grid cell. With a plate, lay everything on it; without, everything stands on z = 0. Decide which ONE element carries the message: it alone gets `material: 'accent'` / `stroke: 'accent'`.
 3. **Write the scene file** (skeletons below; start from the closest file in `<skill>/examples/`).
 4. **Preview and look at it:** `node <skill>/scripts/preview.mjs scene.mjs --out <dir>` then open `<dir>/<name>-preview.png` with the Read tool. Fix what you see — wrong overlaps, labels colliding, a tag covering something, parts touching in an exploded view — and preview again. Do not skip this loop: most problems are only visible in the image.
 5. **Render the deliverable:**
@@ -24,7 +25,7 @@ Paths below are relative to this skill's directory (`<skill>`). Scene files can 
 ## Style rules (keep them — they are the look)
 
 - Near-black opaque fills, light 1px strokes, a single teal accent. No gradients, glows, drop shadows or extra colours.
-- Every scene sits on a `plate()` (rounded slab, screws, faint grid). Exploded views float instead.
+- With a plate (step 0), the whole scene sits on one `plate()`. Without a plate, the ground is z = 0: objects, ground sensors and conduits start there. Do not draw a substitute floor, grid or shadow. Text that would have gone on the plate goes on an object with `decal`, or is dropped. Exploded views always float.
 - Technical text is UPPERCASE monospace laid on surfaces with `decal` (it follows the plane's perspective). Keep it short: `HOME · 9 KWP`, `VALVE 3`.
 - At most one floating `tag()` per scene, with a dashed leader to what it describes.
 - Motion carries meaning (energy flowing, a signal, a level filling) and stays subtle. Never rotate 3D objects: screen rotation breaks the projection.
@@ -40,6 +41,7 @@ export function build(unit) {
   const P = plate({ size: [10, 7], labels: [{ text: 'GATEWAY · LORA', at: [0.9, 6.4] }] });
   s.add(P.items);
   const G = P.top;                                   // z of the plate's top surface
+  // Without a plate (step 0): drop the three lines above and use `const G = 0;`
   const dev = box({ at: [2, 1.5, G], size: [4.5, 3, 1.3], r: 0.45 });
   s.add(dev);
   s.add(decal({ o: [0, 0, G + 1.3], u: [1, 0, 0], v: [0, 1, 0], after: [dev], items: [
