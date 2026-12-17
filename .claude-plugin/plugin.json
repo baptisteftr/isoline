@@ -5,6 +5,6 @@
   "author": { "name": "Baptiste Fortier", "url": "https://github.com/baptisteftr" },
   "homepage": "https://github.com/baptisteftr/isoline",
   "repository": "https://github.com/baptisteftr/isoline",
-  "license": "MIT",
+  "license": "MIT-0",
   "keywords": ["isometric", "illustration", "svg", "line-art", "dataviz", "iot", "exploded-view"]
 }

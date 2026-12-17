@@ -45,4 +45,4 @@ Les commandes, l'API et le fonctionnement sont décrits dans le [README anglais]
 
 ## Licence
 
-[MIT](LICENSE)
+[MIT-0](LICENSE) (MIT No Attribution) : libre d'usage, de modification et d'exploitation commerciale, sans obligation de citer l'auteur.

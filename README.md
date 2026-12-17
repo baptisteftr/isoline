@@ -86,4 +86,4 @@ Scene files can live anywhere: the scripts resolve `import … from 'isoline'` f
 
 ## License
 
-[MIT](LICENSE)
+[MIT-0](LICENSE) (MIT No Attribution): use, modify and sell it freely, no credit required.
